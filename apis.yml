@@ -1,0 +1,491 @@
+name: GitHub Actions
+x-parent: github
+description: GitHub Actions is GitHub's hosted CI/CD and workflow automation platform, and this record covers the REST API surface that drives
+  it. Eighty-two operations across eleven resource areas let a caller dispatch and cancel workflow runs, poll runs and jobs, read and prune logs,
+  artifacts and caches, seal and rotate encrypted secrets and variables, set Actions permissions and default workflow token scopes, customize
+  the OIDC subject claim used for cloud federation, and register, label and retire self-hosted runners and runner groups. The API is authenticated
+  with bearer tokens (fine-grained or classic PATs, OAuth user tokens, GitHub App installation tokens, or the workflow's own GITHUB_TOKEN), versioned
+  by a dated X-GitHub-Api-Version header, rate limited per hour by authentication method, and paired with a nine-event webhook surface that carries
+  the run and job lifecycle plus the deployment approval callback.
+deliveryModel:
+  model: saas
+  open_source: false
+  commercial: true
+  callable_host: true
+  label: Hosted service · you call their endpoint
+  confidence: high
+  source:
+  - openapi
+  - pricing
+  generated: '2026-08-28'
+  method: derived
+accessModel:
+  pricing: freemium
+  onboarding: self-serve
+  trial: false
+  try_now: true
+  public: false
+  gated: none
+  gated_source:
+  - onboarding
+  label: Freemium · Self-serve signup
+  confidence: high
+  source:
+  - plans
+  - authentication
+  - scopes
+  - rate-limits
+  - security
+  generated: '2026-11-13'
+  method: derived
+image: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+url: https://docs.github.com/en/rest/actions
+created: '2024'
+tags:
+- CI/CD
+- Continuous Integration
+- Continuous Deployment
+- DevOps
+- Pipelines
+- Workflows
+- Automation
+- Developer Tools
+- Software Development
+- Build Automation
+- T1
+- GitHub
+modified: '2026-09-17'
+specificationVersion: '0.23'
+maintainers:
+- FN: GitHub Support
+  type: GitHub
+  name: GitHub, Inc.
+  url: https://github.com
+  email: support@github.com
+- FN: Kin Lane
+  email: kin@apievangelist.com
+common:
+- type: Overlay
+  url: overlays/github-actions-artifacts-api-overlay.yaml
+- type: Overlay
+  url: overlays/github-actions-cache-api-overlay.yaml
+- type: Overlay
+  url: overlays/github-actions-jobs-api-overlay.yaml
+- type: Overlay
+  url: overlays/github-actions-permissions-api-overlay.yaml
+- type: Overlay
+  url: overlays/github-actions-secrets-api-overlay.yaml
+- type: Overlay
+  url: overlays/github-actions-self-hosted-runner-groups-api-overlay.yaml
+- type: Overlay
+  url: overlays/github-actions-self-hosted-runners-api-overlay.yaml
+- type: Overlay
+  url: overlays/github-actions-variables-api-overlay.yaml
+- type: Overlay
+  url: overlays/github-actions-workflow-runs-api-overlay.yaml
+- type: Overlay
+  url: overlays/github-actions-workflows-api-overlay.yaml
+- type: ErrorCatalog
+  url: errors/github-actions-problem-types.yml
+- type: Spectral
+  url: rules/github-actions-spectral-rules.yml
+- type: Spectral
+  url: rules/github-actions-rules.yml
+- type: Spectral
+  url: rules/github-actions-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/github-actions-vocabulary.yml
+- type: Hosts
+  url: hosts/github-actions-hosts.yml
+- type: IntegrationEdges
+  url: integrations/github-actions-integration-edges.yml
+- type: Vendors
+  url: vendors/github-actions-vendors.yml
+- type: Website
+  url: https://github.com
+- type: CapabilityMap
+  url: capabilities/github-actions-capability-edges.yml
+  name: GitHub Actions Business Capability Map
+- type: AgenticAccess
+  url: agentic-access/github-actions-agentic-access.yml
+- type: Authentication
+  url: authentication/github-actions-authentication.yml
+- type: PostmanWorkspace
+  url: https://www.postman.com/kinlaneapi/github-actions/overview
+- type: Arazzo
+  url: arazzo/github-actions-approve-pending-deployment-workflow.yml
+  name: GitHub Actions Approve a Pending Deployment
+- type: Arazzo
+  url: arazzo/github-actions-cancel-run-workflow.yml
+  name: GitHub Actions Cancel a Workflow Run and Confirm
+- type: Arazzo
+  url: arazzo/github-actions-collect-run-artifacts-workflow.yml
+  name: GitHub Actions Collect Workflow Run Artifacts
+- type: Arazzo
+  url: arazzo/github-actions-dispatch-and-track-run-workflow.yml
+  name: GitHub Actions Dispatch and Track a Workflow Run
+- type: Arazzo
+  url: arazzo/github-actions-inspect-failed-job-logs-workflow.yml
+  name: GitHub Actions Inspect Failed Job Logs
+- type: Arazzo
+  url: arazzo/github-actions-prune-repo-caches-workflow.yml
+  name: GitHub Actions Prune Repository Caches
+- type: Arazzo
+  url: arazzo/github-actions-register-runner-workflow.yml
+  name: GitHub Actions Register a Self-hosted Runner
+- type: Arazzo
+  url: arazzo/github-actions-rerun-failed-run-workflow.yml
+  name: GitHub Actions Re-run Failed Jobs and Track
+- type: Arazzo
+  url: arazzo/github-actions-share-org-secret-workflow.yml
+  name: GitHub Actions Share an Organization Secret with Selected Repositories
+- type: Arazzo
+  url: arazzo/github-actions-upsert-repo-secret-workflow.yml
+  name: GitHub Actions Upsert a Repository Secret
+- type: Arazzo
+  url: arazzo/github-actions-upsert-repo-variable-workflow.yml
+  name: GitHub Actions Upsert a Repository Variable
+- type: TermsOfService
+  url: https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+- type: PrivacyPolicy
+  url: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
+- type: RateLimits
+  url: https://docs.github.com/en/rest/overview/rate-limits-for-the-rest-api
+- type: Blog
+  url: https://github.blog/tag/github-actions/
+- type: StatusPage
+  url: https://www.githubstatus.com
+- type: ChangeLog
+  url: https://github.blog/changelog/label/actions/
+- type: GettingStarted
+  url: https://docs.github.com/en/actions/get-started/quickstart
+- type: Authentication
+  url: https://docs.github.com/en/rest/overview/authenticating-to-the-rest-api
+- type: Support
+  url: https://support.github.com
+- type: Pricing
+  url: https://github.com/pricing
+- type: GitHubOrganization
+  url: https://github.com/github
+- type: Portal
+  url: https://docs.github.com/en/rest
+- type: Documentation
+  url: https://docs.github.com/en/actions
+- type: Signup
+  url: https://github.com/signup
+- type: Login
+  url: https://github.com/login
+- type: DeveloperPortal
+  url: https://developer.github.com/
+- type: Marketplace
+  url: https://github.com/marketplace?type=actions
+- type: StackOverflow
+  url: https://stackoverflow.com/questions/tagged/github-actions
+- type: YouTube
+  url: https://www.youtube.com/github
+- type: SDKs
+  url: https://github.com/octokit/octokit.js
+  title: JavaScript SDK
+- type: SDKs
+  url: https://github.com/octokit/octokit.rb
+  title: Ruby SDK
+- type: SDKs
+  url: https://github.com/octokit/octokit.net
+  title: .NET SDK
+- type: SDKs
+  url: https://github.com/google/go-github
+  title: Go SDK
+- type: CLI
+  url: https://cli.github.com/
+- type: GettingStarted
+  url: https://docs.github.com/en/rest/quickstart
+- type: Security
+  url: https://docs.github.com/en/actions/security-for-github-actions
+- type: JSONLD
+  url: json-ld/github-actions-context.jsonld
+- type: JSONSchema
+  url: json-schema/github-actions-workflow-schema.json
+- type: JSONSchema
+  url: json-schema/github-actions-run-schema.json
+- type: JSONSchema
+  url: json-schema/github-actions-job-schema.json
+- type: JSONSchema
+  url: json-schema/github-actions-artifact-schema.json
+- type: JSONSchema
+  url: json-schema/github-actions-secret-schema.json
+- type: JSONSchema
+  url: json-schema/github-actions-runner-schema.json
+- type: JSONSchema
+  url: json-schema/github-actions-variable-schema.json
+- type: JSONSchema
+  url: json-schema/github-actions-cache-schema.json
+- type: JSONSchema
+  url: json-schema/github-actions-simple-user-schema.json
+- type: Features
+  data:
+  - Automated CI/CD workflows triggered by repository events
+  - Matrix builds across multiple OS and language versions
+  - Reusable workflows and composite actions
+  - Encrypted secrets and variables at repo, org, and environment scopes
+  - Self-hosted and GitHub-hosted runner management
+  - Workflow artifact storage and sharing
+  - Deployment protection rules and environment approvals
+  - OIDC integration for cloud provider authentication
+  - Dependency caching for faster builds
+  - Runner groups for organizational access control
+- type: UseCases
+  data:
+  - Continuous integration and testing on every push or pull request
+  - Automated deployment to cloud environments
+  - Scheduled maintenance and cleanup workflows
+  - Building and publishing container images
+  - Automated code quality and security scanning
+  - Release management and artifact publishing
+- type: Integrations
+  data:
+  - AWS (via OIDC)
+  - Azure (via OIDC)
+  - Google Cloud (via OIDC)
+  - Docker Hub
+  - npm
+  - PyPI
+  - Slack
+  - Jira
+- type: LlmsText
+  url: https://docs.github.com/llms.txt
+- type: Packages
+  url: packages/github-actions-packages.yml
+- type: WellKnown
+  url: well-known/github-actions-well-known.yml
+- type: SecurityTxt
+  url: well-known/github-actions-security.txt
+- type: MCPServer
+  url: mcp/github-actions-mcp.yml
+- type: Conformance
+  url: conformance/github-actions-conformance.yml
+- type: ErrorCatalog
+  url: errors/github-actions-error-codes.yml
+- type: Lifecycle
+  url: lifecycle/github-actions-lifecycle.yml
+- type: OAuthScopes
+  url: scopes/github-actions-scopes.yml
+- type: DomainSecurity
+  url: security/github-actions-domain-security.yml
+- type: VulnerabilityDisclosure
+  url: security/github-actions-vulnerability-disclosure.yml
+- type: TrustCenter
+  url: security/github-actions-trust-center.yml
+- type: Conventions
+  url: conventions/github-actions-conventions.yml
+- type: ChangeLog
+  url: changelog/github-actions-changelog.yml
+- type: CLI
+  url: cli/github-actions-cli.yml
+- type: DataModel
+  url: data-model/github-actions-data-model.yml
+- type: Webhooks
+  url: asyncapi/github-actions-webhooks.yml
+  name: GitHub Actions webhook event catalog
+- type: AgentSkill
+  url: skills/_index.yml
+  name: GitHub Actions Agent Skills
+- type: ToolCrosswalk
+  url: mcp/github-actions-tool-crosswalk.yml
+  name: MCP tool to REST operation crosswalk
+- type: Plans
+  url: plans/github-actions-plans-pricing.yml
+- type: RateLimits
+  url: rate-limits/github-actions-rate-limits.yml
+  name: Published rate limits (structured)
+- type: Vocabulary
+  url: vocabulary/github-actions-vocabulary.yaml
+- type: SpectralRules
+  url: rules/github-actions-spectral-rules.yml
+- type: SpectralRules
+  url: rules/github-actions-jsonschema-spectral-rules.yml
+- type: FinOps
+  url: finops/github-actions-finops.yml
+- type: Deprecation
+  url: https://docs.github.com/en/rest/about-the-rest-api/api-versions
+  name: REST API versions and deprecation policy
+- type: Compliance
+  url: https://github.com/trust-center
+  name: GitHub Trust Center — SOC, ISO and FedRAMP reporting
+- type: Roadmap
+  url: https://github.com/orgs/github/projects/4247
+  name: GitHub Public Roadmap
+- type: Postman
+  url: https://www.postman.com/kinlaneapi/github-actions/overview
+- type: Examples
+  url: examples/github-actions-workflow-run-example.json
+- type: Examples
+  url: examples/github-actions-job-example.json
+- type: Examples
+  url: examples/github-actions-artifact-example.json
+- type: Examples
+  url: examples/github-actions-actions-secret-example.json
+- type: Examples
+  url: examples/github-actions-self-hosted-runner-example.json
+- type: WellKnown
+  url: well-known/github-actions-oauth-protected-resource.json
+  name: RFC 9728 protected-resource metadata for the GitHub MCP server
+- type: WellKnown
+  url: well-known/github-actions-oauth-authorization-server.json
+  name: RFC 8414 authorization-server metadata for github.com/login/oauth
+- type: UsageTerms
+  url: terms/github-actions-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/github-actions-privacy-policy.yml
+- type: DeprecationSchedule
+  url: deprecation/github-actions-deprecation-policy.yml
+- type: Eligibility
+  url: eligibility/github-actions-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/github-actions-ai-preferences.yml
+- type: DataLicense
+  url: data-license/github-actions-data-license.yml
+apis:
+- aid: github-actions:github-actions-oidc-api
+  name: GitHub Actions OIDC API
+  description: Manage OIDC subject claim customization
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - OpenID Connect
+  tags_raw:
+  - OIDC
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-oidc-api-openapi.yml
+  - type: Overlay
+    url: overlays/github-actions-oidc-api-overlay.yaml
+  - type: Documentation
+    url: https://docs.github.com/en/rest/actions
+  - type: Authentication
+    url: https://docs.github.com/en/rest/overview/authenticating-to-the-rest-api
+  - type: GettingStarted
+    url: https://docs.github.com/en/actions/get-started/quickstart
+  - type: APIReference
+    url: https://docs.github.com/en/rest/actions
+  - type: ChangeLog
+    url: https://github.blog/changelog/label/actions/
+  - type: SDKs
+    url: https://github.com/octokit/octokit.js
+  - type: SDKs
+    url: https://github.com/octokit/octokit.rb
+  - type: SDKs
+    url: https://github.com/octokit/octokit.net
+  - type: SDKs
+    url: https://github.com/google/go-github
+  - type: CLI
+    url: https://cli.github.com/manual/gh_workflow_run
+  - type: RateLimits
+    url: https://docs.github.com/en/rest/overview/rate-limits-for-the-rest-api
+  - type: JSONSchema
+    url: json-schema/github-actions-workflow-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-run-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-job-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-artifact-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-secret-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-runner-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-variable-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-cache-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-simple-user-schema.json
+  - type: JSONLD
+    url: json-ld/github-actions-context.jsonld
+- aid: github-actions:github-actions-actions-api
+  name: GitHub Actions Actions API
+  description: Endpoints to manage GitHub Actions using the REST API.
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Actions
+  tags_raw:
+  - actions
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-actions-api-openapi.yml
+  - type: Documentation
+    url: https://docs.github.com/en/rest/actions
+  - type: Authentication
+    url: https://docs.github.com/en/rest/overview/authenticating-to-the-rest-api
+  - type: GettingStarted
+    url: https://docs.github.com/en/actions/get-started/quickstart
+  - type: APIReference
+    url: https://docs.github.com/en/rest/actions
+  - type: ChangeLog
+    url: https://github.blog/changelog/label/actions/
+  - type: SDKs
+    url: https://github.com/octokit/octokit.js
+  - type: SDKs
+    url: https://github.com/octokit/octokit.rb
+  - type: SDKs
+    url: https://github.com/octokit/octokit.net
+  - type: SDKs
+    url: https://github.com/google/go-github
+  - type: CLI
+    url: https://cli.github.com/manual/gh_workflow_run
+  - type: RateLimits
+    url: https://docs.github.com/en/rest/overview/rate-limits-for-the-rest-api
+  - type: JSONLD
+    url: json-ld/github-actions-context.jsonld
+  - type: JSONSchema
+    url: json-schema/github-actions-repository-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-minimal-repository-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-workflow-run-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-job-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-concurrency-group-run-list-schema.json
+  - type: JSONSchema
+    url: json-schema/github-actions-deployment-schema.json
+- aid: github-actions:github-actions-merge-queue-api
+  name: GitHub Actions Merge Queue API
+  description: The merge-queue API from GitHub Actions — 0 operation(s) for merge-queue.
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - merge-queue
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-merge-queue-api-openapi.yml
+  - type: Documentation
+    url: https://docs.github.com/en/rest/actions
+  - type: Authentication
+    url: https://docs.github.com/en/rest/overview/authenticating-to-the-rest-api
+  - type: GettingStarted
+    url: https://docs.github.com/en/actions/get-started/quickstart
+  - type: APIReference
+    url: https://docs.github.com/en/rest/actions
+  - type: ChangeLog
+    url: https://github.blog/changelog/label/actions/
+  - type: SDKs
+    url: https://github.com/octokit/octokit.js
+  - type: SDKs
+    url: https://github.com/octokit/octokit.rb
+  - type: SDKs
+    url: https://github.com/octokit/octokit.net
+  - type: SDKs
+    url: https://github.com/google/go-github
+  - type: CLI
+    url: https://cli.github.com/manual/gh_workflow_run
+  - type: RateLimits
+    url: https://docs.github.com/en/rest/overview/rate-limits-for-the-rest-api
+  - type: JSONLD
+    url: json-ld/github-actions-context.jsonld
+x-enrichment:
+  date: '2026-11-12'
+  status: enriched
+  artifacts_added: 1
+  pass: local-v6
+aid: github-actions

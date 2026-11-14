@@ -5,6 +5,9 @@ artifacts:
   agentic-access/github-actions-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/github-actions-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   arazzo/_index.yml:
     method: derived
     evidence: declared in the artifact
@@ -48,6 +51,12 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   capabilities/github-actions-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   changelog/github-actions-changelog.yml:
@@ -134,11 +143,23 @@ artifacts:
   conventions/github-actions-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/github-actions-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/github-actions-data-model.yml:
     method: derived
     evidence: declared in the artifact
+  deprecation/github-actions-deprecation-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/github-actions-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   errors/github-actions-error-codes.yml:
     method: searched
+    evidence: declared in the artifact
+  errors/github-actions-problem-types.yml:
+    method: derived
     evidence: declared in the artifact
   examples/github-actions-actions-cache-entry-example.json:
     method: unknown
@@ -278,6 +299,9 @@ artifacts:
   json-schema/github-actions-cache-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/github-actions-concurrency-group-run-list-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/github-actions-deployment-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -303,6 +327,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/github-actions-pending-deployment-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/github-actions-repository-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/github-actions-run-schema.json:
@@ -437,7 +464,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -503,6 +530,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/github-actions-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -515,10 +545,20 @@ artifacts:
   mcp/github-actions-tool-crosswalk.yml:
     method: derived
     evidence: declared in the artifact
+  openapi/_original/github-actions-github-actions.yml:
+    method: harvested
+    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
+      to the provider's source is unverified
+  openapi/_original/github-actions-github-actions.yml.provenance.txt:
+    method: searched
+    evidence: declared in the artifact
   openapi/_original/github-actions-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
       to the provider's source is unverified
+  openapi/github-actions-actions-api-openapi.yml:
+    method: derived
+    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/github-actions-artifacts-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -528,6 +568,9 @@ artifacts:
   openapi/github-actions-jobs-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  openapi/github-actions-merge-queue-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/github-actions-oidc-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -633,6 +676,9 @@ artifacts:
   postman/github-actions.postman_collection.json:
     method: derived
     evidence: openapi/github-actions
+  privacy/github-actions-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/github-actions-rate-limits.yml:
     method: unknown
     evidence: no authorship recorded
@@ -680,6 +726,9 @@ artifacts:
     evidence: declared in the artifact
   sla/github-actions-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/github-actions-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vendors/github-actions-vendors.yml:
     method: unknown
