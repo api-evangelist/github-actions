@@ -36,7 +36,7 @@ accessModel:
   - scopes
   - rate-limits
   - security
-  generated: '2026-11-20'
+  generated: '2026-12-07'
   method: derived
 image: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
 url: https://docs.github.com/en/rest/actions
@@ -455,6 +455,8 @@ apis:
   humanURL: https://docs.github.com/en/actions
   baseURL: https://api.github.com
   tags:
+  - Merge Queue
+  tags_raw:
   - merge-queue
   properties:
   - type: OpenAPI
@@ -483,6 +485,108 @@ apis:
     url: https://docs.github.com/en/rest/overview/rate-limits-for-the-rest-api
   - type: JSONLD
     url: json-ld/github-actions-context.jsonld
+- aid: github-actions:github-actions-artifacts-api
+  name: GitHub Actions Artifacts API
+  description: Download and manage workflow run artifacts
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Artifacts
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-artifacts-api-openapi.yml
+- aid: github-actions:github-actions-cache-api
+  name: GitHub Actions Cache API
+  description: Manage workflow dependency caches
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Cache
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-cache-api-openapi.yml
+- aid: github-actions:github-actions-jobs-api
+  name: GitHub Actions Jobs API
+  description: Access information about workflow jobs
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Job
+  tags_raw:
+  - Jobs
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-jobs-api-openapi.yml
+- aid: github-actions:github-actions-permissions-api
+  name: GitHub Actions Permissions API
+  description: Control Actions enablement and permissions
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Permissions
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-permissions-api-openapi.yml
+- aid: github-actions:github-actions-secrets-api
+  name: GitHub Actions Secrets API
+  description: Manage encrypted secrets for Actions
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Secrets
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-secrets-api-openapi.yml
+- aid: github-actions:github-actions-self-hosted-runner-groups-api
+  name: GitHub Actions Self-Hosted Runner Groups API
+  description: Manage runner groups for organizations
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Self-Hosted Runner Groups
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-self-hosted-runner-groups-api-openapi.yml
+- aid: github-actions:github-actions-self-hosted-runners-api
+  name: GitHub Actions Self-Hosted Runners API
+  description: Manage self-hosted runners for workflows
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Self-Hosted Runners
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-self-hosted-runners-api-openapi.yml
+- aid: github-actions:github-actions-variables-api
+  name: GitHub Actions Variables API
+  description: Create and manage workflow variables
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Variables
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-variables-api-openapi.yml
+- aid: github-actions:github-actions-workflow-runs-api
+  name: GitHub Actions Workflow Runs API
+  description: Manage and monitor workflow run executions
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Workflow Runs
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-workflow-runs-api-openapi.yml
+- aid: github-actions:github-actions-workflows-api
+  name: GitHub Actions Workflows API
+  description: Manage workflow files and workflow runs
+  humanURL: https://docs.github.com/en/actions
+  baseURL: https://api.github.com
+  tags:
+  - Workflows
+  properties:
+  - type: OpenAPI
+    url: openapi/github-actions-workflows-api-openapi.yml
 x-enrichment:
   date: '2026-11-12'
   status: enriched
