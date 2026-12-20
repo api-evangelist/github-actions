@@ -15,38 +15,38 @@ artifacts:
     method: derived
     evidence: declared in the artifact
   arazzo/github-actions-approve-pending-deployment-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-cancel-run-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-collect-run-artifacts-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-dispatch-and-track-run-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-inspect-failed-job-logs-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-prune-repo-caches-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-register-runner-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-rerun-failed-run-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-share-org-secret-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-upsert-repo-secret-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/github-actions-upsert-repo-variable-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   asyncapi/github-actions-webhooks.yml:
     method: searched
     evidence: declared in the artifact
@@ -72,23 +72,23 @@ artifacts:
     method: searched
     evidence: declared in the artifact
   collections/github-actions-artifacts-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-artifacts-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-artifacts-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-artifacts-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-cache-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-cache-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-cache-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-cache-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-jobs-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-jobs-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-jobs-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-jobs-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-oidc-api.opencollection.json:
     method: derived
     evidence: openapi/github-actions-oidc-api
@@ -96,47 +96,47 @@ artifacts:
     method: derived
     evidence: openapi/github-actions-oidc-api
   collections/github-actions-permissions-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-permissions-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-permissions-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-permissions-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-secrets-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-secrets-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-secrets-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-secrets-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-self-hosted-runner-groups-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-self-hosted-runner-groups-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-self-hosted-runner-groups-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-self-hosted-runner-groups-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-self-hosted-runners-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-self-hosted-runners-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-self-hosted-runners-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-self-hosted-runners-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-variables-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-variables-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-variables-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-variables-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-workflow-runs-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-workflow-runs-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-workflow-runs-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-workflow-runs-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-workflows-api.opencollection.json:
-    method: derived
-    evidence: openapi/github-actions-workflows-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions-workflows-api.postman_collection.json:
-    method: derived
-    evidence: openapi/github-actions-workflows-api
+    method: unknown
+    evidence: no authorship recorded
   collections/github-actions.opencollection.json:
     method: derived
     evidence: openapi/github-actions
@@ -306,8 +306,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/github-actions-concurrency-group-run-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/github-actions-deployment-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -336,8 +336,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/github-actions-repository-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/github-actions-run-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -473,6 +473,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -536,6 +539,9 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/github-actions-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -558,47 +564,13 @@ artifacts:
   openapi/_original/github-actions-github-actions.yml.provenance.txt:
     method: searched
     evidence: declared in the artifact
-  openapi/_original/github-actions-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
   openapi/github-actions-actions-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-artifacts-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-cache-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-jobs-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/github-actions-merge-queue-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/github-actions-oidc-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-permissions-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-secrets-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-self-hosted-runner-groups-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-self-hosted-runners-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-variables-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-workflow-runs-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/github-actions-workflows-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   overlays/github-actions-actions-api-phrasing-overlay.yaml:
